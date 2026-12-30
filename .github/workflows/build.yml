@@ -25,7 +25,7 @@ jobs:
       - name: ZIP entpacken
         run: |
           ls -la
-          unzip -o "zzzz*.zip"
+          unzip -o "zzzzz*.zip"
           ls -la PlaylistMP3
 
       - name: APK bauen
